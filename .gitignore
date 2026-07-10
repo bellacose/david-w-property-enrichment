@@ -1,0 +1,10 @@
+.venv/
+.env
+output/*.csv
+output/*.json
+__pycache__/
+*.pyc
+.DS_Store
+# Never commit the service account JSON
+*service-account*.json
+*google_creds*.json
